@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:05.057
+You upgraded from a hundred megabits to one gigabit per second.
+
+00:00:05.057 --> 00:00:09.452
+Downloads got faster, but some apps still feel slow. Why?
+
+00:00:10.002 --> 00:00:13.881
+Bandwidth is how much data a link can carry each second.
+
+00:00:13.881 --> 00:00:19.354
+Latency is how long data takes to get there. Round-trip time is there and back.
+
+00:00:19.904 --> 00:00:23.843
+Think of a highway. More lanes carry more cars at once,
+
+00:00:23.843 --> 00:00:28.356
+but one car’s trip still takes the same time at the same speed.
+
+00:00:28.906 --> 00:00:33.586
+Now picture a task that needs twenty round trips, one after another,
+
+00:00:33.586 --> 00:00:38.542
+each taking a hundred milliseconds. That’s about two seconds of waiting,
+
+00:00:38.542 --> 00:00:39.574
+on either link.
+
+00:00:40.124 --> 00:00:44.181
+The analogy has a limit: on a jammed road, more lanes do help,
+
+00:00:44.181 --> 00:00:47.976
+and a congested link does get quicker with more bandwidth.
+
+00:00:48.526 --> 00:00:51.139
+Big downloads are limited by bandwidth.
+
+00:00:51.139 --> 00:00:54.422
+Lots of back-and-forth is limited by round trips.
+
